@@ -1,0 +1,6 @@
+.codex-backup-password.local.txt
+codex-backup.tar.enc
+*.tmp
+*.tar
+*.tar.gz
+staging/
